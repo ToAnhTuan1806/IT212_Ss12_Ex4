@@ -1,0 +1,10 @@
+Dựa vào mã nguồn của chức năng "Đăng ký mở tài khoản cơ bản" của dự án eKYC (bao gồm các trường fullName, email, phone, citizenId, dob), hãy đóng vai QA/Tester và thực hiện các nhiệm vụ sau:
+
+1. Sinh Test Case: Lập bảng danh sách các Test Case dưới định dạng Markdown bao gồm:
+   - Positive Test Case: Các trường hợp hợp lệ.
+   - Negative Test Case: Các trường hợp lỗi (để trống, sai định dạng, trùng lặp...).
+   - Boundary Test Case: Các trường hợp biên (chuỗi quá dài/quá ngắn, tuổi đúng 18).
+
+2. Sinh Dữ liệu kiểm thử (Mock Data): Sinh 50 dòng dữ liệu giả lập dưới định dạng CSV chứa thông tin khách hàng ngẫu nhiên. Dữ liệu phải khớp với chuẩn định dạng Việt Nam (Tên tiếng Việt, đầu số điện thoại di động VN, CCCD 12 số, email hợp lệ, ngày sinh trên 18 tuổi).
+
+3. Sinh mã Unit Test: Dựa vào logic trong AccountServiceImpl, viết class AccountServiceTest.java sử dụng JUnit 5 và Mockito để test các kịch bản chính (Đăng ký thành công, Lỗi trùng CCCD, Lỗi chưa đủ 18 tuổi).

@@ -1,0 +1,51 @@
+id,fullName,phone,email,citizenId,dob
+1,Nguyễn Văn Tuấn,0912345001,tuan.nguyen1@example.com,001090123001,1990-05-12
+2,Trần Thị Mai,0987654002,mai.tran2@example.com,030192123002,1992-08-23
+3,Lê Hoàng Nam,0934567003,nam.le3@example.com,031085123003,1985-11-05
+4,Phạm Thu Hà,0901234004,ha.pham4@example.com,001095123004,1995-02-14
+5,Hoàng Quang Hải,0978901005,hai.hoang5@example.com,034088123005,1988-07-30
+6,Vũ Trọng Phụng,0912345006,phung.vu6@example.com,001091123006,1991-01-20
+7,Đặng Hữu Trí,0987654007,tri.dang7@example.com,030193123007,1993-09-15
+8,Bùi Bích Thủy,0934567008,thuy.bui8@example.com,031086123008,1986-04-18
+9,Đỗ Thành Đạt,0901234009,dat.do9@example.com,001096123009,1996-12-10
+10,Hồ Ngọc Yến,0978901010,yen.ho10@example.com,034089123010,1989-06-25
+11,Ngô Bảo Châu,0912345011,chau.ngo11@example.com,001092123011,1992-03-08
+12,Dương Hữu Thắng,0987654012,thang.duong12@example.com,030194123012,1994-10-22
+13,Lý Nhã Kỳ,0934567013,ky.ly13@example.com,031087123013,1987-05-14
+14,Đinh Công Trứ,0901234014,tru.dinh14@example.com,001097123014,1997-01-05
+15,Tô Hoài Lâm,0978901015,lam.to15@example.com,034090123015,1990-08-19
+16,Phan Đăng Khôi,0912345016,khoi.phan16@example.com,001093123016,1993-04-11
+17,Tống Mỹ Linh,0987654017,linh.tong17@example.com,030195123017,1995-11-26
+18,Châu Kim Sang,0934567018,sang.chau18@example.com,031088123018,1988-06-03
+19,Thái Trà My,0901234019,my.thai19@example.com,001098123019,1998-02-28
+20,Lã Thanh Huyền,0978901020,huyen.la20@example.com,034091123020,1991-09-17
+21,Mai Quốc Anh,0912345021,anh.mai21@example.com,001094123021,1994-05-09
+22,Cao Bằng Lăng,0987654022,lang.cao22@example.com,030196123022,1996-12-04
+23,Khúc Anh Tài,0934567023,tai.khuc23@example.com,031089123023,1989-07-21
+24,Tạ Tuyết Mai,0901234024,mai.ta24@example.com,001099123024,1999-03-16
+25,Ông Cao Thắng,0978901025,thang.ong25@example.com,034092123025,1992-10-10
+26,Nghiêm Xuân Tú,0912345026,tu.nghiem26@example.com,001095123026,1995-06-02
+27,Đoàn Kiều Trang,0987654027,trang.doan27@example.com,030197123027,1997-01-27
+28,Quách Tấn An,0934567028,an.quach28@example.com,031090123028,1990-08-14
+29,Lại Hải Minh,0901234029,minh.lai29@example.com,001100123029,2000-04-09
+30,Phí Hùng Sơn,0978901030,son.phi30@example.com,034093123030,1993-11-23
+31,Bạch Công Khanh,0912345031,khanh.bach31@example.com,001096123031,1996-07-18
+32,Diệp Tuyền,0987654032,tuyen.diep32@example.com,030198123032,1998-02-11
+33,Tôn Thất Hiệp,0934567033,hiep.ton33@example.com,031091123033,1991-09-06
+34,Kiều Trinh,0901234034,trinh.kieu34@example.com,001101123034,2001-05-01
+35,Võ Tấn Lộc,0978901035,loc.vo35@example.com,034094123035,1994-12-26
+36,Đồng Khởi,0912345036,khoi.dong36@example.com,001097123036,1997-08-20
+37,Chử Văn Nghĩa,0987654037,nghia.chu37@example.com,030199123037,1999-03-15
+38,Kim Tiểu Long,0934567038,long.kim38@example.com,031092123038,1992-10-09
+39,Uông Bí,0901234039,bi.uong39@example.com,001102123039,2002-06-04
+40,Lư Thế Phong,0978901040,phong.lu40@example.com,034095123040,1995-01-29
+41,Hà Gia Kính,0912345041,kinh.ha41@example.com,001098123041,1998-09-24
+42,Lăng Cường,0987654042,cuong.lang42@example.com,030200123042,2000-04-19
+43,Chung Tử Đơn,0934567043,don.chung43@example.com,031093123043,1993-11-13
+44,Nông Dân Bền,0901234044,ben.nong44@example.com,001103123044,2003-07-09
+45,Cấn Văn Minh,0978901045,minh.can45@example.com,034096123045,1996-02-02
+46,Bành Tổ,0912345046,to.banh46@example.com,001099123046,1999-10-28
+47,Trương Chi,0987654047,chi.truong47@example.com,030201123047,2001-05-23
+48,Giản Dị,0934567048,di.gian48@example.com,031094123048,1994-12-17
+49,Thạch Kim Tuấn,0901234049,tuan.thach49@example.com,001104123049,2004-08-12
+50,Ma Văn Kỷ,0978901050,ky.ma50@example.com,034097123050,1997-03-07
